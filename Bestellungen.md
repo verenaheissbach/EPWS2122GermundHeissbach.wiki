@@ -22,3 +22,15 @@ https://www.conrad.de/de/p/makerfactory-mf-6402393-relais-modul-1-st-2134131.htm
 ### Breadboard
 
 https://www.conrad.de/de/p/joy-it-breadboard-entwicklerkit-1-st-1341733.html
+
+### Temperatursensor
+
+https://www.conrad.de/de/p/sontec-tt6-a3b0c6d0e0-pt100-temperaturfuehler-30-bis-180-c-1579096.html
+
+### Wasserstandssensor
+
+https://www.wellenshop.de/tankgeber-11233
+
+### Magnetventil
+
+https://www.conrad.de/de/p/whadda-magnetventil-wpm422-wpm422-12-v-dc-schlauchsteckverbindung-aussen-8-mm-1-st-2330794.html
