@@ -1,3 +1,6 @@
+## Präskriptives Domänenmodell 1. Iteration
+![](https://github.com/verenaheissbach/EPWS2122GermundHeissbach/blob/main/images/Pr%C3%A4skriptivesDom%C3%A4nenmodell_1.png?raw=true)
+
 ## Deskriptives Domänenmodell 3. Iteration
 Anmerkungen an Messwerten für besseres Verständnis eingefügt: Wie sollte auf zu niedrige oder zu hohe Werte reagiert werden?
 
