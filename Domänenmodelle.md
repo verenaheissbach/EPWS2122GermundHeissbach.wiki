@@ -4,4 +4,4 @@
 
 ## Deskriptives Domänenmodell 1.Iteration
 
-![] (https://github.com/verenaheissbach/EPWS2122GermundHeissbach/blob/main/images/Dom%C3%A4nenmodell%20EP_Iteration1.png?raw=true) 
+![](https://github.com/verenaheissbach/EPWS2122GermundHeissbach/blob/main/images/Dom%C3%A4nenmodell%20EP_Iteration1.png?raw=true) 
