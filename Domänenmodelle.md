@@ -1,5 +1,5 @@
 ## Deskriptives Domänenmodell 3. Iteration
-Anmerkungen an Messwerten für besseres Verständnis hinzugefügt: Wie sollte auf zu niedrige oder zu hohe Werte reagiert werden?
+Anmerkungen an Messwerten für besseres Verständnis eingefügt: Wie sollte auf zu niedrige oder zu hohe Werte reagiert werden?
 
 
 ![](https://raw.githubusercontent.com/verenaheissbach/EPWS2122GermundHeissbach/main/images/Domaenenmodell_Iteration3.png?token=ARS4JFZB4R6PGTBIAKYY2HLBRPWBS)
