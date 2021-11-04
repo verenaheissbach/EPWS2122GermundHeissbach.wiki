@@ -5,7 +5,7 @@
 Anmerkungen an Messwerten für besseres Verständnis eingefügt: Wie sollte auf zu niedrige oder zu hohe Werte reagiert werden?
 
 
-![](https://raw.githubusercontent.com/verenaheissbach/EPWS2122GermundHeissbach/main/images/Domaenenmodell_Iteration3.png?token=ARS4JFZB4R6PGTBIAKYY2HLBRPWBS)
+![](https://raw.githubusercontent.com/verenaheissbach/EPWS2122GermundHeissbach/main/images/Dom%C3%A4nenmodell%20EP(3).png?token=ARS4JF4ASSQ3TX45YM4R2CTBRTX2E)
 
 
 ## Deskriptives Domänenmodell 2.Iteration
