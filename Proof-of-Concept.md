@@ -1,3 +1,24 @@
+# PoC #1: Daten (Messwerte) der Sensoren mittels einer Systemschnittstelle abfragen/empfangen
+
+### Beschreibung 
+Als Systemschnittstelle könnte z.B. ein Raspberry Pi fungieren.  Die Sensoren sollen die gemessenen Werte (Temperatur und Wasserstand) an eine Schnittstelle senden können. Diese Schnittstelle soll Daten empfangen und abfragen können.
+
+### Schritte 
+* Die Sensoren sind in der Anlage installiert
+* Die Sensoren messen die jeweiligen Messwerte (Temperatur, Wasserstand)
+* Sie senden die gemessenen Daten an die Systemschnittstelle
+* Die Schnittstelle empfängt die Daten und kann diese Weiterverarbeiten (Benachrichtigung von Nutzern, Speicherung, Auswertung, etc.)
+
+### Exit Kriterien
+Die Werte wurden erfolgreich gemessen, gesendet und empfangen. Eine Kommunikation zwischen den Systemen (Sensor  und Schnittstelle) ist möglich.
+
+### Fail Kriterien
+* Die Sensoren können keine Daten messen und senden
+* Schnittstelle empfängt keine Daten
+* Keine Verknüpfung der Systeme möglich
+
+### Fallbacks
+Sollten die Sensoren keine Werte messen können, sollten sie erneut kalibriert und evtl. neu installiert werden. Ist es nicht möglich eine Verknüpfung zwischen den Sensoren und der Schnittstelle herzustellen, soll mit Dummy Daten gearbeitet werden. Ggf. Hilft eine neue Installation und Konfigurierung der Schnittstelle.
 
 # PoC #2: Erste Implementierungen und Installationen am Raspberry Pi
 
